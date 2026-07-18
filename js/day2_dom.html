@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <h1>hello</h1>  
+  <script>
+    // dom in javascript is a way to access and manipulate the elements of a web page. It allows you to change the content, style, and structure of the page dynamically using JavaScript.
+    // The DOM represents the page as a tree of objects, where each object corresponds to an element in the HTML document. You can use JavaScript to traverse this tree, select elements, and modify their properties and attributes.
+    // For example, you can use the document.getElementById() method to select an element by its ID, and then use the innerHTML property to change its content. You can also use the style property to change the element's CSS styles, or add and remove elements from the page
+
+
+    // Example of DOM manipulation 
+     getelementbyid("demo").innerHTML = "Hello World!";    
+     // queryselector is a method that allows you to select elements from the DOM using CSS selectors. It returns the first element that matches the specified selector. For example, you can use document.querySelector("#myId") to select an element with the ID "myId", or document.querySelector(".myClass") to select an element with the class "myClass". You can also use more complex selectors, such as document.querySelector("div > p") to select a <p> element that is a direct child of a <div> element.
+    // Example of querySelector
+    const element = document.querySelector("#demo");
+    element.innerHTML = "Hello World!"; 
+    
+    // selecting and modifying elements using querySelectorAll
+    const elements = document.querySelectorAll(".myClass");
+    elements.forEach((element) => {
+        element.style.color = "red";
+    }); 
+    // selecting and modifying elements using getElementsByClassName
+    const elementsByClassName = document.getElementsByClassName("myClass"); 
+    
+    
+  </script>
+
+</body>
+</html>
